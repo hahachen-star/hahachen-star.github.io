@@ -1,0 +1,7 @@
+Thinking companion: companion-thinking.webp
+Created with the built-in image generation tool, based on the existing website companion.
+Prompt: Preserve the same illustrated female character, brown ponytail with plain black hair tie, black glasses, navy blazer with red/white trim and capybara shirt. Show a chest-up three-quarter thoughtful pose, one hand supporting chin, eyes slightly upward. Preserve textured hand-drawn illustration style. Transparent background; no text, extra symbols or scenery.
+
+vlm-timeline-vector.svg is a code-native vector reconstruction of the user-supplied historical VLM timeline. It is decorative background context, not the student's own project chronology or a current model survey.
+
+campus-evening.webp uses the user-supplied campus photograph. Original image resolution is retained; no claim of recovered photographic detail.

@@ -1,0 +1,4 @@
+The SVG marks in this directory come from the Simple Icons project, version 16.0.0.
+Package source: https://cdn.jsdelivr.net/npm/simple-icons@16.0.0/icons/
+Project: https://github.com/simple-icons/simple-icons
+The marks identify the tools named in the website's toolkit. Brand colours are set by the website stylesheet/content data.
