@@ -1,6 +1,9 @@
 # Hi, Professor
 
-Thanks for reviewing this page.
+> Thanks for reviewing this page.
 
-Site: https://hahachen-star.github.io/
+### Live site
+
+[https://hahachen-star.github.io/](https://hahachen-star.github.io/)
+
 
